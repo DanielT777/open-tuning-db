@@ -1,0 +1,14 @@
+{
+  "total_rows": 10866,
+  "unique_brands": 83,
+  "unique_models": 964,
+  "stages": {
+    "Stage 1": 7937,
+    "Stage 2": 1144,
+    "Gearbox": 1531,
+    "E85": 11,
+    "Eco": 243
+  },
+  "generated_at": "2026-05-26T06:08:04.711Z",
+  "license": "CC-BY-4.0"
+}
